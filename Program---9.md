@@ -12,3 +12,4 @@ Result screenshots
 
 Python Code
 
+https://github.com/RyeCat13/Lab-9/blob/main/Program%209%20-%20Comp%20SCi%20Lab.py
